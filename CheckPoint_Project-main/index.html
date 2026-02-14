@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CheckPoint - Game Release Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>CheckPoint</h1>
+  </div>
+
+  <div class="container">
+    <div class="calendar">
+      <h2>Game Release Calendar</h2>
+      <div class="calendar-header">
+        <button onclick="changeMonth(-1)">← Previous</button>
+        <span id="month-label">Month Year</span>
+        <button onclick="changeMonth(1)">Next →</button>
+      </div>
+      <div id="calendar" class="calendar-grid"></div>
+    </div>
+
+    <div class="game-list">
+      <h2>Upcoming Game Releases</h2>
+      <ul id="game-releases"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+/* Body Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6f7ff;
+    padding: 20px;
+    text-align: center;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+  }
+  
+  h1 {
+    color: #003d66;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Navigation Buttons */
+  .calendar-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+  }
+  
+  button {
+    background-color: #007acc;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #005a99;
+    transform: scale(1.05);
+  }
+  
+  #month-label {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #004d80;
+  }
+  
+  /* Calendar Styles */
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+  }
+  
+  .calendar-day {
+    padding: 15px;
+    background-color: #f0f8ff;
+    border: 1px solid #007acc;
+    border-radius: 8px;
+    min-height: 60px;
+    color: #005a99;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  .calendar-day:hover {
+    background-color: #b3d9ff;
+    transform: translateY(-3px);
+    transition: all 0.3s;
+  }
+  
+  /* No Games Message */
+  .no-games {
+    grid-column: span 7;
+    text-align: center;
+    background-color: #ffcccb;
+    color: #721c24;
+    padding: 20px;
+    font-weight: bold;
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+    margin: 10px 0;
+  }
+  
+  /* Game Release List */
+  #game-releases {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+  }
+  
+  #game-releases li {
+    background-color: #d6eaff;
+    padding: 8px 12px;
+    border: 1px solid #005a99;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    font-size: 1rem;
+  }
+  
+  #game-releases li:hover {
+    background-color: #b3d9ff;
+    cursor: pointer;
+    transform: translateY(-2px);
+    transition: all 0.2s;
+  }
+  
